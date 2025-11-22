@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Nutrition: The Ultimate Guide for Students</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h3><i class="fa-solid fa-leaf"></i> Smart Nutrition</h3>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#survey">Survey Insights</a></li>
+                <li><a href="#chapter1">Chapter 1: The Brain-Food Connection</a></li>
+                <li><a href="#chapter2">Chapter 2: The Student's Pantry</a></li>
+                <li><a href="#chapter3">Chapter 3: Meal Prep Made Easy</a></li>
+                <li><a href="#chapter4">Chapter 4: Dorm Room Delights</a></li>
+                <li><a href="#chapter5">Chapter 5: The Energy Equation</a></li>
+                <li><a href="#chapter6">Chapter 6: Eating to Beat Stress</a></li>
+                <li><a href="#chapter7">Chapter 7: Decoding the Supermarket</a></li>
+                <li><a href="#chapter8">Chapter 8: Beyond the Basics</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#glossary">Glossary</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+        </nav>
+        <div class="theme-switcher">
+            <p>Mode</p>
+            <label class="switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider round"></span>
+            </label>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="main-header">
+            <h1>Smart Nutrition: The Ultimate Guide for Students</h1>
+            <p class="subtitle">Eat Smarter, Not Harder. Maximize Your Focus, Energy, and Well-being.</p>
+        </header>
+
+        <article>
+            <section id="introduction" class="content-section">
+                <h2>Introduction: Fueling Your Academic Success</h2>
+                <p>It’s 1 AM. Your eyes burn from staring at a screen, an important deadline looms, and your dinner consisted of lukewarm instant noodles and the last of a shared bag of chips. Sound familiar? University life is a marathon of lectures, late-night study sessions, and social commitments. Yet, too many students attempt to run this marathon on fumes, powered by caffeine, sugar, and convenience foods. The inevitable result is a cycle of energy crashes, persistent brain fog during crucial lectures, and a feeling of being constantly run down.</p>
+                <p>This guide is your secret weapon. It’s not a restrictive diet plan or a list of expensive, hard-to-find "superfoods." It is a blueprint for a sustainable, healthier lifestyle designed specifically for the demands of student life. We will provide you with simple, science-backed strategies to fuel your brain and body effectively. You'll learn how to make smart food choices that boost your concentration, reduce stress, and provide the sustained energy needed to excel not just in your studies, but in your social life as well. Think of this as your personal roadmap to a healthier, more successful, and more vibrant you.</p>
+            </section>
+
+            <section id="survey" class="content-section">
+                <h2>Survey Insights: A Data-Driven Guide</h2>
+                <p>This guide is built on real data. We analyzed feedback from <strong id="studentCount">50</strong> students to address the actual challenges and interests of a university population. This dashboard provides a snapshot of our key findings, shaping the advice in the chapters ahead.</p>
+                <div class="charts-grid">
+                    <div class="chart-container">
+                        <h4>Top Topics of Interest</h4>
+                        <canvas id="chartTopics"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Weekly Activity Levels</h4>
+                        <canvas id="chartActivity"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Confidence in Nutrition Knowledge</h4>
+                        <canvas id="chartConfidence"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Habits of Reading Nutrition Labels</h4>
+                        <canvas id="chartLabels"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Daily Meal Frequency</h4>
+                        <canvas id="chartMeals"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Perceived Nutrient Deficiencies</h4>
+                        <canvas id="chartNutrients"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="chapter1" class="content-section">
+                <h2>Chapter 1: The Brain-Food Connection</h2>
+                <h3>Fueling for Focus</h3>
+                <p>Have you ever found yourself reading the same paragraph over and over, unable to absorb the information? Or felt your mind drift during a lecture, no matter how hard you try to concentrate? This "brain fog" isn't a personal failing; it's often a direct result of your diet. Your brain is an energy-hungry organ, consuming about 20% of your body's daily calorie intake. The quality of those calories directly impacts its function.</p>
+                <img src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Student studying with focus">
+                
+                <h4>The Role of Macronutrients</h4>
+                <p>Your brain relies on a steady supply of glucose, a simple sugar derived from carbohydrates. However, not all carbs are created equal.</p>
+                <ul>
+                    <li><strong>Complex Carbohydrates:</strong> Foods like oats, brown rice, and whole-wheat bread release glucose slowly and steadily. This provides the consistent energy your brain needs for sustained focus during long study sessions.</li>
+                    <li><strong>Simple Carbohydrates:</strong> Sugary drinks and snacks cause a rapid spike in blood sugar, followed by a sharp crash. This crash is what leads to that familiar feeling of lethargy and an inability to concentrate.</li>
+                </ul>
+                <div class="visual-aid ascii-diagram">
+<pre>
+Steady Energy (Complex Carbs)
+  ▲
+  |
+  |      /~~~~~~~~~\
+  |     /           \
+  |____/             \____
+  +----------------------> Time
+
+Spike & Crash (Simple Carbs)
+  ▲
+  |
+  |      /--\
+  |     /    \
+  |____/      \__________
+  +----------------------> Time
+</pre>
+                </div>
+                <p><strong>Protein</strong> is equally vital. It provides amino acids, the building blocks for neurotransmitters—chemicals that carry signals between brain cells. Tyrosine, for example, found in chicken, fish, and beans, is crucial for producing dopamine and norepinephrine, which are key for alertness and focus.</p>
+                <p><strong>Healthy Fats,</strong> especially Omega-3 fatty acids found in salmon, walnuts, and flaxseeds, are critical for brain structure. Your brain is nearly 60% fat, and these fatty acids help maintain the integrity of brain cell membranes, facilitating communication between cells.</p>
+
+                <div class="note">
+                    <p><strong>Tip:</strong> Before a long study session, have a snack that combines a complex carb and a protein, like an apple with peanut butter or a small bowl of oatmeal with nuts. This combination provides both immediate and sustained energy for your brain.</p>
+                </div>
+            </section>
+
+            <section id="chapter2" class="content-section">
+                <h2>Chapter 2: The Student's Pantry</h2>
+                <h3>Smart Shopping on a Budget</h3>
+                <p>Eating healthy on a student budget can feel like a monumental challenge, but with a little planning, it's entirely achievable. A well-stocked pantry is your first line of defense against last-minute, unhealthy takeout orders.</p>
+                <img src="https://images.pexels.com/photos/775031/pexels-photo-775031.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Student shopping for groceries on a budget">
+
+                <h4>Building Your Foundation</h4>
+                <p>Focus on versatile, non-perishable items that can form the base of many different meals.</p>
+                <ul>
+                    <li><strong>Grains:</strong> Rolled oats, brown rice, quinoa, whole-wheat pasta.</li>
+                    <li><strong>Proteins:</strong> Canned beans (black beans, chickpeas), lentils, canned tuna or salmon, peanut butter.</li>
+                    <li><strong>Fats:</strong> Olive oil, nuts (almonds, walnuts), seeds (chia, flax, sunflower).</li>
+                    <li><strong>Flavor:</strong> Onions, garlic, dried herbs and spices (oregano, cumin, paprika), soy sauce, vegetable or chicken stock cubes.</li>
+                </ul>
+
+                <h4>Shopping Strategies</h4>
+                <ol>
+                    <li><strong>Never Shop Hungry:</strong> This is the golden rule. Shopping on an empty stomach leads to impulse buys, which are often processed, unhealthy, and not on your list.</li>
+                    <li><strong>Make a List:</strong> Plan your meals for the week ahead and create a detailed shopping list. Stick to it.</li>
+                    <li><strong>Buy in Bulk (Wisely):</strong> Items like rice, pasta, and oats are often cheaper per unit when bought in larger quantities.</li>
+                    <li><strong>Embrace Frozen Produce:</strong> Frozen fruits and vegetables are just as nutritious as fresh ones (sometimes more so, as they are frozen at peak ripeness). They are also cheaper and last much longer, reducing food waste.</li>
+                    <li><strong>Look for Sales:</strong> Check weekly flyers for deals on fresh produce and protein. Plan your meals around what's on sale.</li>
+                </ol>
+                <div class="example">
+                    <p><strong>Example Budget-Friendly Haul:</strong> A large bag of oats, a bag of brown rice, a dozen eggs, a block of tofu, a bag of frozen broccoli, a can of black beans, a jar of pasta sauce, and a bag of apples. This can form the basis for dozens of meals, from oatmeal for breakfast to a tofu and broccoli stir-fry for dinner.</p>
+                </div>
+            </section>
+
+            <section id="chapter3" class="content-section">
+                <h2>Chapter 3: Meal Prep Made Easy</h2>
+                <h3>Your Weekly Blueprint</h3>
+                <p>The number one reason students cite for not eating healthier is a lack of time. Meal prepping is the solution. Investing just one or two hours on a Sunday can set you up with healthy, ready-to-go meals for the entire week, saving you time, money, and stress.</p>
+                <img src="https://images.pexels.com/photos/7129613/pexels-photo-7129613.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Meal prep containers with healthy food">
+
+                <h4>The 1-Hour Weekend Plan</h4>
+                <p>The key is to keep it simple. You don't need to cook five different elaborate meals. Focus on preparing components that can be mixed and matched.</p>
+                <div class="visual-aid html-diagram">
+                    <div class="flow-chart">
+                        <div class="flow-step"><span>1. Cook a Grain</span><p>Make a large batch of brown rice or quinoa.</p></div>
+                        <div class="arrow">&rarr;</div>
+                        <div class="flow-step"><span>2. Roast Vegetables</span><p>Toss broccoli, bell peppers, and sweet potatoes with olive oil and roast on a sheet pan.</p></div>
+                        <div class="arrow">&rarr;</div>
+                        <div class="flow-step"><span>3. Prepare a Protein</span><p>Bake chicken breasts, cook a block of tofu, or hard-boil a half-dozen eggs.</p></div>
+                        <div class="arrow">&rarr;</div>
+                        <div class="flow-step"><span>4. Assemble</span><p>Portion the grain, veggies, and protein into containers for grab-and-go lunches.</p></div>
+                    </div>
+                </div>
+
+                <h4>Mix-and-Match Meal Ideas</h4>
+                <p>With your prepped components, you can easily assemble a variety of meals:</p>
+                <ul>
+                    <li><strong>Lunch Bowl:</strong> Quinoa base, roasted veggies, and sliced chicken. Top with a simple vinaigrette.</li>
+                    <li><strong>Quick Stir-fry:</strong> Sauté your pre-cooked rice and veggies with some tofu and a splash of soy sauce.</li>
+                    <li><strong>Salad Booster:</strong> Add your roasted vegetables and hard-boiled eggs to a bag of mixed greens for a hearty salad.</li>
+                </ul>
+                <div class="note">
+                    <p><strong>Tip:</strong> Invest in a good set of glass or BPA-free plastic containers. This will make storing and transporting your meals much easier and safer.</p>
+                </div>
+            </section>
+
+            <section id="chapter4" class="content-section">
+                <h2>Chapter 4: Dorm Room Delights</h2>
+                <h3>No-Kitchen, No-Problem Recipes</h3>
+                <p>Living in a dorm without access to a full kitchen can feel limiting, but you can still create delicious and nutritious meals with just a microwave, a kettle, and a mini-fridge.</p>
+                <img src="https://images.pexels.com/photos/6937433/pexels-photo-6937433.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Simple meal prepared in a dorm room setting">
+
+                <h4>Essential Dorm-Room Tools</h4>
+                <ul>
+                    <li>A reliable microwave</li>
+                    <li>An electric kettle</li>
+                    <li>A good quality thermos or insulated flask</li>
+                    <li>A sharp knife and cutting board</li>
+                    <li>Microwave-safe bowls and plates</li>
+                </ul>
+
+                <h4>Microwave Miracles</h4>
+                <ol>
+                    <li><strong>"Baked" Sweet Potato:</strong> Pierce a sweet potato several times with a fork, then microwave for 5-7 minutes, or until tender. Slice it open and top with a spoonful of canned black beans, a sprinkle of cheese, or a dollop of Greek yogurt.</li>
+                    <li><strong>Microwave Scrambled Eggs:</strong> Whisk two eggs with a splash of milk in a microwave-safe mug. Microwave for 45 seconds, stir, then microwave for another 30-45 seconds until cooked.</li>
+                    <li><strong>Quick Quesadilla:</strong> Place a whole-wheat tortilla on a plate, sprinkle with cheese and canned beans, and top with another tortilla. Microwave for 60-90 seconds until the cheese is melted.</li>
+                </ol>
+
+                <h4>Just-Add-Water Wonders</h4>
+                <ul>
+                    <li><strong>Overnight Oats:</strong> In a jar, combine 1/2 cup of rolled oats, 1/2 cup of milk or water, a tablespoon of chia seeds, and a little sweetener like maple syrup. Stir, cover, and refrigerate overnight. In the morning, top with fruit.</li>
+                    <li><strong>Couscous Salad:</strong> Place 1/2 cup of couscous in a bowl. Pour 3/4 cup of boiling water from your kettle over it, cover, and let it sit for 10 minutes. Fluff with a fork and mix in chopped cucumber, tomatoes, and chickpeas.</li>
+                </ul>
+            </section>
+
+            <section id="chapter5" class="content-section">
+                <h2>Chapter 5: The Energy Equation</h2>
+                <h3>Foods That Fight Fatigue</h3>
+                <p>That mid-afternoon slump isn't inevitable. While it's tempting to reach for an energy drink or a coffee, this only provides a temporary lift and often leads to a bigger crash later. Sustainable energy comes from balanced meals that stabilize your blood sugar.</p>
+                <img src="https://images.pexels.com/photos/4065137/pexels-photo-4065137.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Person feeling energetic and vibrant">
+
+                <h4>The Enemies of Energy</h4>
+                <ul>
+                    <li><strong>Sugar:</strong> The primary culprit. It causes a rapid energy spike followed by a crash that leaves you feeling more tired than before.</li>
+                    <li><strong>Refined Grains:</strong> White bread, white pasta, and pastries act similarly to sugar in your body.</li>
+                    <li><strong>Heavy, Fatty Meals:</strong> Large meals high in unhealthy fats can leave you feeling sluggish as your body diverts significant energy to digestion.</li>
+                </ul>
+
+                <h4>The Heroes of Energy</h4>
+                <ul>
+                    <li><strong>Iron:</strong> This mineral is essential for transporting oxygen in your blood. A deficiency can lead to profound fatigue. Find it in lean red meat, spinach, lentils, and fortified cereals.</li>
+                    <li><strong>B Vitamins:</strong> These vitamins are crucial for converting the food you eat into usable energy. They are found in whole grains, eggs, and leafy greens.</li>
+                    <li><strong>Magnesium:</strong> Involved in hundreds of biochemical reactions in the body, including energy production. Sources include almonds, avocados, and black beans.</li>
+                    <li><strong>Hydration:</strong> Even mild dehydration can cause feelings of fatigue and poor concentration. Keep a water bottle with you at all times.</li>
+                </ul>
+                <div class="note">
+                    <p><strong>Tip:</strong> Instead of a sugary snack, try a handful of almonds and a banana. The almonds provide protein and healthy fats for sustained energy, while the banana offers potassium and natural sugars for a gentle lift.</p>
+                </div>
+            </section>
+
+            <section id="chapter6" class="content-section">
+                <h2>Chapter 6: Eating to Beat Stress</h2>
+                <h3>Nutrition for Mental Well-being</h3>
+                <p>Exam periods and tight deadlines can send stress levels soaring. During these times, your body produces cortisol, the "stress hormone." Chronic high cortisol can disrupt sleep, increase cravings for unhealthy food, and negatively impact mood. The right foods can help your body better manage this stress response.</p>
+                <img src="https://images.pexels.com/photos/3771089/pexels-photo-3771089.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Person looking calm and relaxed">
+
+                <h4>Foods That Calm</h4>
+                <ul>
+                    <li><strong>Complex Carbs:</strong> Foods like oatmeal and sweet potatoes can boost levels of serotonin, a neurotransmitter that has a calming effect.</li>
+                    <li><strong>Vitamin C:</strong> Found in oranges, bell peppers, and broccoli, Vitamin C can help curb levels of cortisol.</li>
+                    <li><strong>Magnesium:</strong> This mineral, found in leafy greens and nuts, helps relax muscles and calm the nervous system. A deficiency can exacerbate feelings of anxiety.</li>
+                    <li><strong>Omega-3 Fatty Acids:</strong> The anti-inflammatory properties of Omega-3s (from fatty fish, walnuts) can help counteract the negative effects of stress hormones.</li>
+                </ul>
+
+                <h4>The Gut-Brain Axis</h4>
+                <p>A growing body of research highlights the "gut-brain axis," a powerful connection between your digestive system and your brain. Your gut is home to trillions of bacteria that influence everything from your immune system to your mood. A diet high in processed foods can disrupt this delicate ecosystem, while a diet rich in fiber and fermented foods can support it.</p>
+                <div class="example">
+                    <p><strong>Example:</strong> Incorporate probiotic-rich foods like Greek yogurt, kefir, or kimchi into your diet to support a healthy gut microbiome, which may in turn help improve your resilience to stress.</p>
+                </div>
+            </section>
+
+            <section id="chapter7" class="content-section">
+                <h2>Chapter 7: Decoding the Supermarket</h2>
+                <h3>Labels, Myths, and Making Informed Choices</h3>
+                <p>The supermarket is filled with marketing claims designed to make products seem healthier than they are. "Low-fat," "all-natural," and "gluten-free" don't automatically mean healthy. Learning to read a nutrition label is the single most empowering skill for becoming an informed consumer.</p>
+                <img src="https://images.pexels.com/photos/7190345/pexels-photo-7190345.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Person reading a nutrition label on a food product">
+
+                <h4>How to Read a Nutrition Label</h4>
+                <ol>
+                    <li><strong>Start with the Serving Size:</strong> All the numbers on the label refer to a single serving. Be realistic about how many servings you're actually consuming.</li>
+                    <li><strong>Check the Ingredients List:</strong> Ingredients are listed by weight. If sugar or an unpronounceable chemical is one of the first three ingredients, it's a red flag. A shorter ingredients list is generally better.</li>
+                    <li><strong>Beware of Added Sugars:</strong> Look for "Added Sugars" on the label. This is the sugar that isn't naturally occurring in the food. The American Heart Association recommends no more than 36g for men and 25g for women per day.</li>
+                    <li><strong>Understand Fats:</strong> Don't fear fat, but choose wisely. Look for products with low levels of Saturated Fat and zero Trans Fat. Monounsaturated and Polyunsaturated fats are the healthy ones.</li>
+                </ol>
+
+                <h4>Common Nutrition Myths</h4>
+                <ul>
+                    <li><strong>Myth: "Fat-free" is always healthy.</strong> Reality: When fat is removed, it's often replaced with sugar and salt to make the product taste good.</li>
+                    <li><strong>Myth: You need to detox.</strong> Reality: Your liver and kidneys are incredibly efficient detoxification organs. You don't need expensive juices or cleanses. Just drink water and eat fiber.</li>
+                    <li><strong>Myth: Carbs make you gain weight.</strong> Reality: Excess calories of any kind lead to weight gain. Unrefined, complex carbohydrates are a vital source of energy and nutrients.</li>
+                </ul>
+            </section>
+
+            <section id="chapter8" class="content-section">
+                <h2>Chapter 8: Beyond the Basics</h2>
+                <h3>Supplements, Hydration, and Sleep</h3>
+                <p>A balanced diet is the foundation of good health, but a few other key factors can significantly enhance your well-being, especially under the pressures of student life.</p>
+                <img src="https://images.pexels.com/photos/3850633/pexels-photo-3850633.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Glass of water next to vitamin supplements">
+
+                <h4>A Sensible Approach to Supplements</h4>
+                <p>For most healthy students, a balanced diet provides all necessary nutrients. However, some supplements might be worth considering:</p>
+                <ul>
+                    <li><strong>Vitamin D:</strong> Especially for students in colder climates with less sun exposure during winter months.</li>
+                    <li><strong>Omega-3:</strong> If you don't eat fatty fish regularly, a fish oil or algae-based supplement can be beneficial for brain health.</li>
+                    <li><strong>Iron:</strong> Vegetarians and vegans, in particular, may need to monitor their iron levels.</li>
+                </ul>
+                <div class="note">
+                    <p><strong>Important:</strong> Always talk to a doctor or registered dietitian before starting any new supplement regimen.</p>
+                </div>
+
+                <h4>The Critical Role of Hydration</h4>
+                <p>We've mentioned it before, but it bears repeating: water is essential. Dehydration can impair cognitive function, cause headaches, and lead to fatigue. Aim to drink water consistently throughout the day, not just when you feel thirsty. Thirst is a sign that you're already dehydrated.</p>
+                <div class="example">
+                    <p><strong>Hydration Hack:</strong> Start your day with a large glass of water before you have any coffee or tea. This helps to rehydrate you after a long night's sleep.</p>
+                </div>
+
+                <h4>Sleep: The Ultimate Performance Enhancer</h4>
+                <p>Sleep is not a luxury; it's a biological necessity. During sleep, your brain consolidates memories (essential for learning) and clears out metabolic waste. Poor sleep disrupts hormones that regulate appetite, leading to increased cravings for high-calorie, low-nutrient foods. Prioritizing 7-9 hours of quality sleep per night is one of the most effective things you can do for your academic performance and your health.</p>
+            </section>
+
+            <section id="conclusion" class="content-section">
+                <h2>Conclusion: Your Journey to Smarter Eating</h2>
+                <p>Navigating the world of nutrition as a student doesn't have to be complicated or expensive. By focusing on a few core principles—choosing whole foods, planning ahead, and listening to your body—you can build a foundation of health that will support you through your academic career and beyond.</p>
+                <p>This guide is not about perfection. It's about progress. It's about embracing the 80/20 rule: making mindful, healthy choices 80% of the time, and allowing yourself the flexibility to enjoy life the other 20%. Don't let one "unhealthy" meal derail your efforts. Every meal is a new opportunity to nourish your body and mind. Start small, be consistent, and celebrate your progress. You have the knowledge and the tools—now go out and fuel your success.</p>
+            </section>
+
+            <section id="summary" class="content-section">
+                <h2>Summary: Key Takeaways</h2>
+                <ul>
+                    <li><strong>Fuel Your Brain:</strong> Prioritize complex carbs, lean protein, and healthy fats for sustained focus and energy.</li>
+                    <li><strong>Shop Smart:</strong> Plan your meals, make a list, and build a pantry of versatile, budget-friendly staples.</li>
+                    <li><strong>Embrace Meal Prep:</strong> Dedicate a small amount of time each week to prepare meal components. It's the best investment you can make for your health.</li>
+                    <li><strong>Master Your Microwave:</strong> You can create healthy, delicious meals even without a full kitchen.</li>
+                    <li><strong>Balance Your Energy:</strong> Avoid sugar crashes by choosing whole foods that provide stable, lasting energy.</li>
+                    <li><strong>Eat to De-Stress:</strong> Use nutrition to support your mental well-being, especially during high-pressure periods.</li>
+                    <li><strong>Read the Label:</strong> Become an informed consumer by learning to decode nutrition labels and see past marketing hype.</li>
+                    <li><strong>Don't Forget the Pillars:</strong> A healthy diet is most effective when combined with adequate hydration and consistent, quality sleep.</li>
+                </ul>
+            </section>
+
+            <section id="glossary" class="content-section">
+                <h2>Glossary: Key Terms</h2>
+                <dl>
+                    <dt>Amino Acids</dt>
+                    <dd>The building blocks of protein, essential for many bodily functions, including the creation of neurotransmitters.</dd>
+                    <dt>Complex Carbohydrates</dt>
+                    <dd>Carbohydrates that are digested slowly, providing a steady release of energy. Found in whole grains, legumes, and starchy vegetables.</dd>
+                    <dt>Cortisol</dt>
+                    <dd>A hormone released in response to stress. Chronically high levels can have negative health effects.</dd>
+                    <dt>Gut-Brain Axis</dt>
+                    <dd>The two-way communication network that links the central nervous system with the digestive system.</dd>
+                    <dt>Macronutrients</dt>
+                    <dd>The three main categories of nutrients we consume: carbohydrates, proteins, and fats.</dd>
+                    <dt>Neurotransmitter</dt>
+                    <dd>A chemical messenger that transmits signals across a synapse from one neuron (nerve cell) to another.</dd>
+                    <dt>Omega-3 Fatty Acids</dt>
+                    <dd>A type of healthy polyunsaturated fat, crucial for brain health and reducing inflammation. Found in fatty fish, walnuts, and flaxseeds.</dd>
+                    <dt>Probiotics</dt>
+                    <dd>Live beneficial bacteria found in fermented foods like yogurt and kefir, which support a healthy gut microbiome.</dd>
+                </dl>
+            </section>
+
+            <section id="quiz" class="content-section">
+                <h2>Quiz: Test Your Knowledge</h2>
+                <form id="nutrition-quiz">
+                    <div class="quiz-question">
+                        <p>1. Which of these snacks is best for sustained focus before an exam?</p>
+                        <label><input type="radio" name="q1" value="a"> A candy bar</label><br>
+                        <label><input type="radio" name="q1" value="b"> An energy drink</label><br>
+                        <label><input type="radio" name="q1" value="c"> An apple with peanut butter</label><br>
+                    </div>
+                    <div class="quiz-question">
+                        <p>2. What is the "golden rule" of grocery shopping?</p>
+                        <label><input type="radio" name="q2" value="a"> Only buy brand names</label><br>
+                        <label><input type="radio" name="q2" value="b"> Never shop hungry</label><br>
+                        <label><input type="radio" name="q2" value="c"> Always buy in bulk</label><br>
+                    </div>
+                    <div class="quiz-question">
+                        <p>3. The "gut-brain axis" refers to the connection between your digestive system and what?</p>
+                        <label><input type="radio" name="q3" value="a"> Your heart</label><br>
+                        <label><input type="radio" name="q3" value="b"> Your mood and cognitive function</label><br>
+                        <label><input type="radio" name="q3" value="c"> Your bones</label><br>
+                    </div>
+                    <button type="submit" class="btn">See Results</button>
+                </form>
+                <div id="quiz-results" class="quiz-results"></div>
+            </section>
+        </article>
+
+        <footer class="main-footer">
+            <p>&copy; 2025 Smart Nutrition Project. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <button id="scrollToTopBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
